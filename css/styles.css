@@ -197,6 +197,34 @@ h2 {
     overflow-wrap: anywhere;
 }
 
+/* CV and portfolio pages */
+.doc {
+    padding-bottom: 48px;
+    border-top: 0;
+}
+
+.doc h1 {
+    font-family: var(--serif);
+    font-weight: 600;
+    font-size: 2rem;
+    margin: 0 0 32px;
+}
+
+.doc-frame {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 0 32px;
+}
+
+.doc-frame iframe {
+    display: block;
+    width: 100%;
+    height: 80vh;
+    min-height: 520px;
+    border: 1px solid var(--line);
+    background: #fff;
+}
+
 /* Footer */
 .footer {
     padding: 48px 0 72px;
