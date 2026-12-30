@@ -225,6 +225,63 @@ h2 {
     background: #fff;
 }
 
+/* CV */
+.cv-head h1 {
+    font-size: clamp(2rem, 5vw, 2.6rem);
+}
+
+.entry {
+    margin-top: 40px;
+}
+
+.entry:first-of-type {
+    margin-top: 0;
+}
+
+.entry .when {
+    margin: 0 0 4px;
+    font-family: var(--mono);
+    font-size: 0.85rem;
+    color: var(--muted);
+}
+
+.entry h3 {
+    margin: 0;
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+.entry .org {
+    margin: 0 0 12px;
+    color: var(--muted);
+}
+
+.entry ul {
+    margin: 0;
+    padding-left: 1.2em;
+}
+
+.entry li {
+    margin-bottom: 8px;
+}
+
+.cv-cols {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+
+.tags {
+    margin: 0;
+}
+
+@media (max-width: 520px) {
+    .cv-cols {
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
+}
+
 /* Footer */
 .footer {
     padding: 48px 0 72px;
