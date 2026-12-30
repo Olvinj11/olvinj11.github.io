@@ -1,87 +1,81 @@
 <!DOCTYPE html>
 <html lang="es">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portafolio - Ingeniero en Tecnologías Computacionales</title>
+    <title>olvinj11 · Ingeniero en Tecnologías Computacionales</title>
+    <meta name="description" content="Portafolio de un ingeniero en tecnologías computacionales: APIs, aplicaciones móviles e integración de sistemas.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600&family=Source+Serif+4:wght@600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="/css/styles.css">
-    <link rel="" href="/js/main.js">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+    <script src="/js/main.js" defer></script>
 </head>
-
 <body>
-
     <header class="header">
         <div class="container">
-            <h1>CodeCrafter</h1>
-            <nav>
+            <a class="brand" href="#inicio">olvinj11</a>
+            <nav aria-label="Principal">
                 <ul>
-                    <li><a href="#inicio">Inicio</a></li>
-                    <li><a href="#habilidades">Habilidades</a></li>
+                    <li><a href="#habilidades">Trabajo</a></li>
                     <li><a href="#proyectos">Proyectos</a></li>
                     <li><a href="#contacto">Contacto</a></li>
                 </ul>
             </nav>
-            <a href="#" class="btn">Contratar</a>
         </div>
     </header>
-
     <main>
         <section id="inicio" class="hero">
             <div class="container">
-                <div class="hero-content">
-                    <h2>Ingeniero computacional listo para hacer magia digital.</h2>
-                    <p>Desarrollo de APIs RESTful robustas y escalables, aplicaciones nativas con React Native, e
-                        integración de sistemas.</p>
-                    <a href="#" class="btn btn-secondary">Ver Portafolio</a>
+                <h1>Ingeniero en tecnologías computacionales. Construyo APIs y apps móviles.</h1>
+                <p>Trabajo con Python y C# en el backend, React Native en el móvil, y conecto sistemas que
+                    ya existen para que funcionen juntos.</p>
+                <div class="links">
+                    <a href="#proyectos">Ver proyecto</a>
+                    <a href="#contacto">Escribirme</a>
                 </div>
             </div>
         </section>
-
         <section id="habilidades" class="skills">
             <div class="container">
-                <h2>Mis Superpoderes Digitales</h2>
-                <div class="skill-cards">
-                    <div class="card">
-                        <h3>Desarrollo Full-Stack</h3>
-                        <p>Desde el backend con Python y C# hasta el frontend con React Native.</p>
-                    </div>
-                    <div class="card">
-                        <h3>Optimización Constante</h3>
-                        <p>Mejoro plataformas existentes para un rendimiento superior.</p>
-                    </div>
-                </div>
+                <span class="label">01 / Trabajo</span>
+                <h2>En qué trabajo</h2>
+                <dl>
+                    <dt>Desarrollo full-stack</dt>
+                    <dd>APIs RESTful en Python y C#, y aplicaciones nativas con React Native.</dd>
+                    <dt>Integración de sistemas</dt>
+                    <dd>Conectar servicios y plataformas que no fueron pensados para hablar entre sí.</dd>
+                    <dt>Mejora de plataformas existentes</dt>
+                    <dd>Medir dónde está lento algo que ya funciona y corregirlo.</dd>
+                </dl>
             </div>
         </section>
-
         <section id="proyectos" class="projects">
             <div class="container">
-                <h2>Mi Código en Acción</h2>
-                <p>Observa cómo mis creaciones cobran vida y resuelven problemas reales.</p>
+                <span class="label">02 / Proyectos</span>
+                <h2>Una demostración</h2>
+                <p>Un video del proyecto funcionando.</p>
                 <div class="project-video">
-                    <iframe width="560" height="315" src="https://www.youtube.com/embed/BY2mTMBkuFI" frameborder="0"
+                    <iframe src="https://www.youtube.com/embed/BY2mTMBkuFI" title="Demostración del proyecto"
+                        loading="lazy"
                         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                         allowfullscreen></iframe>
                 </div>
             </div>
         </section>
-
         <section id="contacto" class="contact">
             <div class="container">
-                <h2>Contáctame</h2>
-                <p>Busco desafíos innovadores donde la tecnología sea la solución.</p>
-                <a href="mailto:tu-email@ejemplo.com" class="btn">Enviar un Mensaje</a>
+                <span class="label">03 / Contacto</span>
+                <h2>Contacto</h2>
+                <p>Si tienes un problema de software que resolver, escríbeme.</p>
+                <a class="mail" href="mailto:tu-email@ejemplo.com">tu-email@ejemplo.com</a>
             </div>
         </section>
     </main>
-
     <footer class="footer">
         <div class="container">
-            <p>&copy; 2024 CodeCrafter. Todos los derechos reservados.</p>
+            <p>&copy; 2024 olvinj11</p>
         </div>
     </footer>
-
 </body>
-
 </html>
